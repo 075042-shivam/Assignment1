@@ -1,0 +1,91 @@
+{
+  "stores": [
+    {
+      "_id": "K",
+      "name": "Campus"
+    },
+    {
+      "_id": "M",
+      "name": "Market"
+    }
+  ],
+  "sample": [
+    {
+      "_id": "O001",
+      "store": "M",
+      "day": "2026-09-01 00:00:00",
+      "status": "sold",
+      "item": {
+        "sku": "Tea",
+        "qty": 2,
+        "price": 30
+      }
+    },
+    {
+      "_id": "O002",
+      "store": "K",
+      "day": "2026-09-01 00:00:00",
+      "status": "sold",
+      "item": {
+        "sku": "Tea",
+        "qty": 3,
+        "price": 30
+      }
+    }
+  ],
+  "largeSold": 22,
+  "top": [
+    {
+      "_id": "O007",
+      "store": "M",
+      "day": "2026-09-04 00:00:00",
+      "item": {
+        "qty": 4
+      }
+    },
+    {
+      "_id": "O011",
+      "store": "M",
+      "day": "2026-09-06 00:00:00",
+      "item": {
+        "qty": 4
+      }
+    },
+    {
+      "_id": "O019",
+      "store": "M",
+      "day": "2026-09-10 00:00:00",
+      "item": {
+        "qty": 4
+      }
+    },
+    {
+      "_id": "O023",
+      "store": "M",
+      "day": "2026-09-12 00:00:00",
+      "item": {
+        "qty": 4
+      }
+    },
+    {
+      "_id": "O027",
+      "store": "M",
+      "day": "2026-09-14 00:00:00",
+      "item": {
+        "qty": 4
+      }
+    }
+  ],
+  "byStore": [
+    {
+      "_id": "Market",
+      "orders": 23,
+      "INR": 2440
+    },
+    {
+      "_id": "Campus",
+      "orders": 22,
+      "INR": 1580
+    }
+  ]
+}

@@ -1,0 +1,734 @@
+[
+  {
+    "_id": 1,
+    "orderId": "O001",
+    "store": "M",
+    "day": "2026-09-01",
+    "status": " SOLD ",
+    "item": {
+      "sku": "Tea",
+      "qty": 2,
+      "price": 30
+    }
+  },
+  {
+    "_id": 2,
+    "orderId": "O002",
+    "store": "K",
+    "day": "2026-09-01",
+    "status": "sold",
+    "item": {
+      "sku": "Tea",
+      "qty": "3",
+      "price": 30
+    }
+  },
+  {
+    "_id": 3,
+    "orderId": "O003",
+    "store": "X",
+    "day": "2026-09-02",
+    "status": "sold",
+    "item": {
+      "sku": "Coffee",
+      "qty": 4,
+      "price": 50
+    }
+  },
+  {
+    "_id": 4,
+    "orderId": "O004",
+    "store": "K",
+    "day": "2026-09-31",
+    "status": "sold",
+    "item": {
+      "sku": "Tea",
+      "qty": 1,
+      "price": 30
+    }
+  },
+  {
+    "_id": 5,
+    "orderId": "O005",
+    "store": "M",
+    "day": "2026-09-03",
+    "status": "cancelled",
+    "item": {
+      "sku": "Tea",
+      "qty": -1,
+      "price": 30
+    }
+  },
+  {
+    "_id": 6,
+    "orderId": "O006",
+    "store": "K",
+    "day": "2026-09-03",
+    "status": null,
+    "item": {
+      "sku": "Coffee",
+      "qty": 3,
+      "price": 50
+    }
+  },
+  {
+    "_id": 7,
+    "orderId": "O007",
+    "store": "M",
+    "day": "2026-09-04",
+    "status": "sold",
+    "item": {
+      "sku": "Tea",
+      "qty": 4,
+      "price": 30
+    }
+  },
+  {
+    "_id": 8,
+    "orderId": "O008",
+    "store": "K",
+    "day": "2026-09-04",
+    "status": "sold",
+    "item": {
+      "sku": "Tea",
+      "qty": 1,
+      "price": 30
+    }
+  },
+  {
+    "_id": 9,
+    "orderId": "O009",
+    "store": "M",
+    "day": "2026-09-05",
+    "status": "sold",
+    "item": {
+      "sku": "Coffee",
+      "qty": 2,
+      "price": 50
+    }
+  },
+  {
+    "_id": 10,
+    "orderId": "O010",
+    "store": "K",
+    "day": "2026-09-05",
+    "status": "cancelled",
+    "item": {
+      "sku": "Tea",
+      "qty": 3,
+      "price": 30
+    }
+  },
+  {
+    "_id": 11,
+    "orderId": "O011",
+    "store": "M",
+    "day": "2026-09-06",
+    "status": "sold",
+    "item": {
+      "sku": "Tea",
+      "qty": 4,
+      "price": 30
+    }
+  },
+  {
+    "_id": 12,
+    "orderId": "O012",
+    "store": "K",
+    "day": "2026-09-06",
+    "status": "sold",
+    "item": {
+      "sku": "Coffee",
+      "qty": 1,
+      "price": 50
+    }
+  },
+  {
+    "_id": 13,
+    "orderId": "O013",
+    "store": "M",
+    "day": "2026-09-07",
+    "status": "sold",
+    "item": {
+      "sku": "Tea",
+      "qty": 2,
+      "price": 30
+    }
+  },
+  {
+    "_id": 14,
+    "orderId": "O014",
+    "store": "K",
+    "day": "2026-09-07",
+    "status": "sold",
+    "item": {
+      "sku": "Tea",
+      "qty": 3,
+      "price": 30
+    }
+  },
+  {
+    "_id": 15,
+    "orderId": "O015",
+    "store": "M",
+    "day": "2026-09-08",
+    "status": "cancelled",
+    "item": {
+      "sku": "Coffee",
+      "qty": 4,
+      "price": 50
+    }
+  },
+  {
+    "_id": 16,
+    "orderId": "O016",
+    "store": "K",
+    "day": "2026-09-08",
+    "status": "sold",
+    "item": {
+      "sku": "Tea",
+      "qty": 1,
+      "price": 30
+    }
+  },
+  {
+    "_id": 17,
+    "orderId": "O017",
+    "store": "M",
+    "day": "2026-09-09",
+    "status": "sold",
+    "item": {
+      "sku": "Tea",
+      "qty": 2,
+      "price": 30
+    }
+  },
+  {
+    "_id": 18,
+    "orderId": "O018",
+    "store": "K",
+    "day": "2026-09-09",
+    "status": "sold",
+    "item": {
+      "sku": "Coffee",
+      "qty": 3,
+      "price": 50
+    }
+  },
+  {
+    "_id": 19,
+    "orderId": "O019",
+    "store": "M",
+    "day": "2026-09-10",
+    "status": "sold",
+    "item": {
+      "sku": "Tea",
+      "qty": 4,
+      "price": 30
+    }
+  },
+  {
+    "_id": 20,
+    "orderId": "O020",
+    "store": "K",
+    "day": "2026-09-10",
+    "status": "cancelled",
+    "item": {
+      "sku": "Tea",
+      "qty": 1,
+      "price": 30
+    }
+  },
+  {
+    "_id": 21,
+    "orderId": "O021",
+    "store": "M",
+    "day": "2026-09-11",
+    "status": "sold",
+    "item": {
+      "sku": "Coffee",
+      "qty": 2,
+      "price": 50
+    }
+  },
+  {
+    "_id": 22,
+    "orderId": "O022",
+    "store": "K",
+    "day": "2026-09-11",
+    "status": "sold",
+    "item": {
+      "sku": "Tea",
+      "qty": 3,
+      "price": 30
+    }
+  },
+  {
+    "_id": 23,
+    "orderId": "O023",
+    "store": "M",
+    "day": "2026-09-12",
+    "status": "sold",
+    "item": {
+      "sku": "Tea",
+      "qty": 4,
+      "price": 30
+    }
+  },
+  {
+    "_id": 24,
+    "orderId": "O024",
+    "store": "K",
+    "day": "2026-09-12",
+    "status": "sold",
+    "item": {
+      "sku": "Coffee",
+      "qty": 1,
+      "price": 50
+    }
+  },
+  {
+    "_id": 25,
+    "orderId": "O025",
+    "store": "M",
+    "day": "2026-09-13",
+    "status": "cancelled",
+    "item": {
+      "sku": "Tea",
+      "qty": 2,
+      "price": 30
+    }
+  },
+  {
+    "_id": 26,
+    "orderId": "O026",
+    "store": "K",
+    "day": "2026-09-13",
+    "status": "sold",
+    "item": {
+      "sku": "Tea",
+      "qty": 3,
+      "price": 30
+    }
+  },
+  {
+    "_id": 27,
+    "orderId": "O027",
+    "store": "M",
+    "day": "2026-09-14",
+    "status": "sold",
+    "item": {
+      "sku": "Coffee",
+      "qty": 4,
+      "price": 50
+    }
+  },
+  {
+    "_id": 28,
+    "orderId": "O028",
+    "store": "K",
+    "day": "2026-09-14",
+    "status": "sold",
+    "item": {
+      "sku": "Tea",
+      "qty": 1,
+      "price": 30
+    }
+  },
+  {
+    "_id": 29,
+    "orderId": "O029",
+    "store": "M",
+    "day": "2026-09-15",
+    "status": "sold",
+    "item": {
+      "sku": "Tea",
+      "qty": 2,
+      "price": 30
+    }
+  },
+  {
+    "_id": 30,
+    "orderId": "O030",
+    "store": "K",
+    "day": "2026-09-15",
+    "status": "cancelled",
+    "item": {
+      "sku": "Coffee",
+      "qty": 3,
+      "price": 50
+    }
+  },
+  {
+    "_id": 31,
+    "orderId": "O031",
+    "store": "M",
+    "day": "2026-09-16",
+    "status": "sold",
+    "item": {
+      "sku": "Tea",
+      "qty": 4,
+      "price": 30
+    }
+  },
+  {
+    "_id": 32,
+    "orderId": "O032",
+    "store": "K",
+    "day": "2026-09-16",
+    "status": "sold",
+    "item": {
+      "sku": "Tea",
+      "qty": 1,
+      "price": 30
+    }
+  },
+  {
+    "_id": 33,
+    "orderId": "O033",
+    "store": "M",
+    "day": "2026-09-17",
+    "status": "sold",
+    "item": {
+      "sku": "Coffee",
+      "qty": 2,
+      "price": 50
+    }
+  },
+  {
+    "_id": 34,
+    "orderId": "O034",
+    "store": "K",
+    "day": "2026-09-17",
+    "status": "sold",
+    "item": {
+      "sku": "Tea",
+      "qty": 3,
+      "price": 30
+    }
+  },
+  {
+    "_id": 35,
+    "orderId": "O035",
+    "store": "M",
+    "day": "2026-09-18",
+    "status": "cancelled",
+    "item": {
+      "sku": "Tea",
+      "qty": 4,
+      "price": 30
+    }
+  },
+  {
+    "_id": 36,
+    "orderId": "O036",
+    "store": "K",
+    "day": "2026-09-18",
+    "status": "sold",
+    "item": {
+      "sku": "Coffee",
+      "qty": 1,
+      "price": 50
+    }
+  },
+  {
+    "_id": 37,
+    "orderId": "O037",
+    "store": "M",
+    "day": "2026-09-19",
+    "status": "sold",
+    "item": {
+      "sku": "Tea",
+      "qty": 2,
+      "price": 30
+    }
+  },
+  {
+    "_id": 38,
+    "orderId": "O038",
+    "store": "K",
+    "day": "2026-09-19",
+    "status": "sold",
+    "item": {
+      "sku": "Tea",
+      "qty": 3,
+      "price": 30
+    }
+  },
+  {
+    "_id": 39,
+    "orderId": "O039",
+    "store": "M",
+    "day": "2026-09-20",
+    "status": "sold",
+    "item": {
+      "sku": "Coffee",
+      "qty": 4,
+      "price": 50
+    }
+  },
+  {
+    "_id": 40,
+    "orderId": "O040",
+    "store": "K",
+    "day": "2026-09-20",
+    "status": "cancelled",
+    "item": {
+      "sku": "Tea",
+      "qty": 1,
+      "price": 30
+    }
+  },
+  {
+    "_id": 41,
+    "orderId": "O041",
+    "store": "M",
+    "day": "2026-09-21",
+    "status": "sold",
+    "item": {
+      "sku": "Tea",
+      "qty": 2,
+      "price": 30
+    }
+  },
+  {
+    "_id": 42,
+    "orderId": "O042",
+    "store": "K",
+    "day": "2026-09-21",
+    "status": "sold",
+    "item": {
+      "sku": "Coffee",
+      "qty": 3,
+      "price": 50
+    }
+  },
+  {
+    "_id": 43,
+    "orderId": "O043",
+    "store": "M",
+    "day": "2026-09-22",
+    "status": "sold",
+    "item": {
+      "sku": "Tea",
+      "qty": 4,
+      "price": 30
+    }
+  },
+  {
+    "_id": 44,
+    "orderId": "O044",
+    "store": "K",
+    "day": "2026-09-22",
+    "status": "sold",
+    "item": {
+      "sku": "Tea",
+      "qty": 1,
+      "price": 30
+    }
+  },
+  {
+    "_id": 45,
+    "orderId": "O045",
+    "store": "M",
+    "day": "2026-09-23",
+    "status": "cancelled",
+    "item": {
+      "sku": "Coffee",
+      "qty": 2,
+      "price": 50
+    }
+  },
+  {
+    "_id": 46,
+    "orderId": "O046",
+    "store": "K",
+    "day": "2026-09-23",
+    "status": "sold",
+    "item": {
+      "sku": "Tea",
+      "qty": 3,
+      "price": 30
+    }
+  },
+  {
+    "_id": 47,
+    "orderId": "O047",
+    "store": "M",
+    "day": "2026-09-24",
+    "status": "sold",
+    "item": {
+      "sku": "Tea",
+      "qty": 4,
+      "price": 30
+    }
+  },
+  {
+    "_id": 48,
+    "orderId": "O048",
+    "store": "K",
+    "day": "2026-09-24",
+    "status": "sold",
+    "item": {
+      "sku": "Coffee",
+      "qty": 1,
+      "price": 50
+    }
+  },
+  {
+    "_id": 49,
+    "orderId": "O049",
+    "store": "M",
+    "day": "2026-09-25",
+    "status": "sold",
+    "item": {
+      "sku": "Tea",
+      "qty": 2,
+      "price": 30
+    }
+  },
+  {
+    "_id": 50,
+    "orderId": "O050",
+    "store": "K",
+    "day": "2026-09-25",
+    "status": "cancelled",
+    "item": {
+      "sku": "Tea",
+      "qty": 3,
+      "price": 30
+    }
+  },
+  {
+    "_id": 51,
+    "orderId": "O051",
+    "store": "M",
+    "day": "2026-09-26",
+    "status": "sold",
+    "item": {
+      "sku": "Coffee",
+      "qty": 4,
+      "price": 50
+    }
+  },
+  {
+    "_id": 52,
+    "orderId": "O052",
+    "store": "K",
+    "day": "2026-09-26",
+    "status": "sold",
+    "item": {
+      "sku": "Tea",
+      "qty": 1,
+      "price": 30
+    }
+  },
+  {
+    "_id": 53,
+    "orderId": "O053",
+    "store": "M",
+    "day": "2026-09-27",
+    "status": "sold",
+    "item": {
+      "sku": "Tea",
+      "qty": 2,
+      "price": 30
+    }
+  },
+  {
+    "_id": 54,
+    "orderId": "O054",
+    "store": "K",
+    "day": "2026-09-27",
+    "status": "sold",
+    "item": {
+      "sku": "Coffee",
+      "qty": 3,
+      "price": 50
+    }
+  },
+  {
+    "_id": 55,
+    "orderId": "O055",
+    "store": "M",
+    "day": "2026-09-28",
+    "status": "cancelled",
+    "item": {
+      "sku": "Tea",
+      "qty": 4,
+      "price": 30
+    }
+  },
+  {
+    "_id": 56,
+    "orderId": "O056",
+    "store": "K",
+    "day": "2026-09-28",
+    "status": "sold",
+    "item": {
+      "sku": "Tea",
+      "qty": 1,
+      "price": 30
+    }
+  },
+  {
+    "_id": 57,
+    "orderId": "O057",
+    "store": "M",
+    "day": "2026-09-29",
+    "status": "sold",
+    "item": {
+      "sku": "Coffee",
+      "qty": 2,
+      "price": 50
+    }
+  },
+  {
+    "_id": 58,
+    "orderId": "O058",
+    "store": "K",
+    "day": "2026-09-29",
+    "status": "sold",
+    "item": {
+      "sku": "Tea",
+      "qty": 3,
+      "price": 30
+    }
+  },
+  {
+    "_id": 59,
+    "orderId": "O059",
+    "store": "M",
+    "day": "2026-09-30",
+    "status": "sold",
+    "item": {
+      "sku": "Tea",
+      "qty": 4,
+      "price": 30
+    }
+  },
+  {
+    "_id": 60,
+    "orderId": "O060",
+    "store": "K",
+    "day": "2026-09-30",
+    "status": "cancelled",
+    "item": {
+      "sku": "Coffee",
+      "qty": 1,
+      "price": 50
+    }
+  },
+  {
+    "_id": 61,
+    "orderId": "O007",
+    "store": "M",
+    "day": "2026-09-04",
+    "status": "sold",
+    "item": {
+      "sku": "Tea",
+      "qty": 4,
+      "price": 30
+    }
+  }
+]

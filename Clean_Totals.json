@@ -1,0 +1,18 @@
+[
+  {
+    "$group": {
+      "_id": "$status",
+      "orders": {
+        "$sum": 1
+      },
+      "lineValue": {
+        "$sum": {
+          "$multiply": [
+            "$item.qty",
+            "$item.price"
+          ]
+        }
+      }
+    }
+  }
+]

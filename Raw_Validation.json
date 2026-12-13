@@ -1,0 +1,43 @@
+[
+  {
+    "$lookup": {
+      "from": "stores",
+      "localField": "store",
+      "foreignField": "_id",
+      "as": "storeMatch"
+    }
+  },
+  {
+    "$set": {
+      "cleanStatus": {
+        "$toLower": {
+          "$trim": {
+            "input": {
+              "$ifNull": [
+                "$status",
+                ""
+              ]
+            }
+          }
+        }
+      },
+      "cleanQty": {
+        "$convert": {
+          "input": "$item.qty",
+          "to": "int",
+          "onError": null,
+          "onNull": null
+        }
+      },
+      "cleanDay": {
+        "$dateFromString": {
+          "dateString": "$day",
+          "format": "%Y-%m-%d",
+          "timezone": "UTC",
+          "onError": null,
+          "onNull": null
+        }
+      }
+    }
+  }
+]

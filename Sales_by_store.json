@@ -1,0 +1,39 @@
+[
+  {
+    "$match": {
+      "status": "sold"
+    }
+  },
+  {
+    "$lookup": {
+      "from": "stores",
+      "localField": "store",
+      "foreignField": "_id",
+      "as": "shop"
+    }
+  },
+  {
+    "$unwind": "$shop"
+  },
+  {
+    "$group": {
+      "_id": "$shop.name",
+      "orders": {
+        "$sum": 1
+      },
+      "INR": {
+        "$sum": {
+          "$multiply": [
+            "$item.qty",
+            "$item.price"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "$sort": {
+      "INR": -1
+    }
+  }
+]

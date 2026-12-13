@@ -1,0 +1,17 @@
+[
+  {
+    "$lookup": {
+      "from": "stores",
+      "localField": "store",
+      "foreignField": "_id",
+      "as": "storeMatch"
+    }
+  },
+  {
+    "$match": {
+      "storeMatch": {
+        "$size": 0
+      }
+    }
+  }
+]

@@ -1,0 +1,364 @@
+about to fork child process, waiting until server is ready for connections.
+forked process: 11
+child process started successfully, parent exiting
+stores | 2 documents verified
+orders_raw | 61 documents verified
+orders | 56 documents verified
+cleaning_log | 7 documents verified
+Cleaning trail
+[
+  {
+    _id: 1,
+    sourceRow: 1,
+    orderId: 'O001',
+    reason: 'status normalised'
+  },
+  {
+    _id: 2,
+    sourceRow: 2,
+    orderId: 'O002',
+    reason: 'quantity cast to integer'
+  },
+  {
+    _id: 3,
+    sourceRow: 3,
+    orderId: 'O003',
+    reason: 'broken store removed'
+  },
+  {
+    _id: 4,
+    sourceRow: 4,
+    orderId: 'O004',
+    reason: 'invalid date removed'
+  },
+  {
+    _id: 5,
+    sourceRow: 5,
+    orderId: 'O005',
+    reason: 'invalid quantity removed'
+  },
+  {
+    _id: 6,
+    sourceRow: 6,
+    orderId: 'O006',
+    reason: 'missing status removed'
+  },
+  {
+    _id: 7,
+    sourceRow: 61,
+    orderId: 'O007',
+    reason: 'duplicate ID removed'
+  }
+]
+Largest sold orders
+[
+  {
+    _id: 'O007',
+    store: 'M',
+    day: ISODate('2026-09-04T00:00:00.000Z'),
+    item: {
+      qty: 4
+    }
+  },
+  {
+    _id: 'O011',
+    store: 'M',
+    day: ISODate('2026-09-06T00:00:00.000Z'),
+    item: {
+      qty: 4
+    }
+  },
+  {
+    _id: 'O019',
+    store: 'M',
+    day: ISODate('2026-09-10T00:00:00.000Z'),
+    item: {
+      qty: 4
+    }
+  },
+  {
+    _id: 'O023',
+    store: 'M',
+    day: ISODate('2026-09-12T00:00:00.000Z'),
+    item: {
+      qty: 4
+    }
+  },
+  {
+    _id: 'O027',
+    store: 'M',
+    day: ISODate('2026-09-14T00:00:00.000Z'),
+    item: {
+      qty: 4
+    }
+  }
+]
+Sales by store
+[
+  {
+    _id: 'Market',
+    orders: 23,
+    INR: 2440
+  },
+  {
+    _id: 'Campus',
+    orders: 22,
+    INR: 1580
+  }
+]
+results | 1 documents verified
+PASS | Assignment 1 | bdma_075042_assignment1 | Refresh Compass
+campaigns_raw | 45211 documents verified
+campaigns | 45211 documents verified
+B1
+[
+  {
+    _id: 'success',
+    n: 1511,
+    success: 978,
+    calls: 2729,
+    ratePct: 64.72534745201854
+  },
+  {
+    _id: 'other',
+    n: 1840,
+    success: 307,
+    calls: 4529,
+    ratePct: 16.684782608695652
+  },
+  {
+    _id: 'failure',
+    n: 4901,
+    success: 618,
+    calls: 9708,
+    ratePct: 12.609671495613139
+  },
+  {
+    _id: 'unknown',
+    n: 36959,
+    success: 3386,
+    calls: 107990,
+    ratePct: 9.161503287426607
+  }
+]
+B2
+[
+  {
+    _id: '1',
+    n: 17544,
+    success: 2561,
+    calls: 17544,
+    ratePct: 14.597583219334245
+  },
+  {
+    _id: '2-3',
+    n: 18026,
+    success: 2019,
+    calls: 41573,
+    ratePct: 11.200488183734606
+  },
+  {
+    _id: '4-5',
+    n: 5286,
+    success: 456,
+    calls: 22908,
+    ratePct: 8.626560726447218
+  },
+  {
+    _id: '6+',
+    n: 4355,
+    success: 253,
+    calls: 42931,
+    ratePct: 5.809414466130884
+  }
+]
+{
+  _id: null,
+  records: 45211,
+  subscriptions: 5289,
+  contacts: 124956
+}
+results | 2 documents verified
+validation_log | 1 documents verified
+PASS | Assignment 2 | bdma_075042_assignment2 | Refresh Compass
+stores | 2 documents verified
+orders_raw | 61 documents verified
+orders | 56 documents verified
+cleaning_log | 7 documents verified
+Cleaning trail
+[
+  {
+    _id: 1,
+    sourceRow: 1,
+    orderId: 'O001',
+    reason: 'status normalised'
+  },
+  {
+    _id: 2,
+    sourceRow: 2,
+    orderId: 'O002',
+    reason: 'quantity cast to integer'
+  },
+  {
+    _id: 3,
+    sourceRow: 3,
+    orderId: 'O003',
+    reason: 'broken store removed'
+  },
+  {
+    _id: 4,
+    sourceRow: 4,
+    orderId: 'O004',
+    reason: 'invalid date removed'
+  },
+  {
+    _id: 5,
+    sourceRow: 5,
+    orderId: 'O005',
+    reason: 'invalid quantity removed'
+  },
+  {
+    _id: 6,
+    sourceRow: 6,
+    orderId: 'O006',
+    reason: 'missing status removed'
+  },
+  {
+    _id: 7,
+    sourceRow: 61,
+    orderId: 'O007',
+    reason: 'duplicate ID removed'
+  }
+]
+Largest sold orders
+[
+  {
+    _id: 'O007',
+    store: 'M',
+    day: ISODate('2026-09-04T00:00:00.000Z'),
+    item: {
+      qty: 4
+    }
+  },
+  {
+    _id: 'O011',
+    store: 'M',
+    day: ISODate('2026-09-06T00:00:00.000Z'),
+    item: {
+      qty: 4
+    }
+  },
+  {
+    _id: 'O019',
+    store: 'M',
+    day: ISODate('2026-09-10T00:00:00.000Z'),
+    item: {
+      qty: 4
+    }
+  },
+  {
+    _id: 'O023',
+    store: 'M',
+    day: ISODate('2026-09-12T00:00:00.000Z'),
+    item: {
+      qty: 4
+    }
+  },
+  {
+    _id: 'O027',
+    store: 'M',
+    day: ISODate('2026-09-14T00:00:00.000Z'),
+    item: {
+      qty: 4
+    }
+  }
+]
+Sales by store
+[
+  {
+    _id: 'Market',
+    orders: 23,
+    INR: 2440
+  },
+  {
+    _id: 'Campus',
+    orders: 22,
+    INR: 1580
+  }
+]
+results | 1 documents verified
+PASS | Assignment 1 | bdma_075042_assignment1 | Refresh Compass
+campaigns_raw | 45211 documents verified
+campaigns | 45211 documents verified
+B1
+[
+  {
+    _id: 'success',
+    n: 1511,
+    success: 978,
+    calls: 2729,
+    ratePct: 64.72534745201854
+  },
+  {
+    _id: 'other',
+    n: 1840,
+    success: 307,
+    calls: 4529,
+    ratePct: 16.684782608695652
+  },
+  {
+    _id: 'failure',
+    n: 4901,
+    success: 618,
+    calls: 9708,
+    ratePct: 12.609671495613139
+  },
+  {
+    _id: 'unknown',
+    n: 36959,
+    success: 3386,
+    calls: 107990,
+    ratePct: 9.161503287426607
+  }
+]
+B2
+[
+  {
+    _id: '1',
+    n: 17544,
+    success: 2561,
+    calls: 17544,
+    ratePct: 14.597583219334245
+  },
+  {
+    _id: '2-3',
+    n: 18026,
+    success: 2019,
+    calls: 41573,
+    ratePct: 11.200488183734606
+  },
+  {
+    _id: '4-5',
+    n: 5286,
+    success: 456,
+    calls: 22908,
+    ratePct: 8.626560726447218
+  },
+  {
+    _id: '6+',
+    n: 4355,
+    success: 253,
+    calls: 42931,
+    ratePct: 5.809414466130884
+  }
+]
+{
+  _id: null,
+  records: 45211,
+  subscriptions: 5289,
+  contacts: 124956
+}
+results | 2 documents verified
+validation_log | 1 documents verified
+PASS | Assignment 2 | bdma_075042_assignment2 | Refresh Compass
+true

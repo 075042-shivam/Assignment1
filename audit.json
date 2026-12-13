@@ -1,0 +1,35 @@
+{
+  "before": 61,
+  "after": 56,
+  "actions": [
+    [
+      "O001",
+      "status normalised"
+    ],
+    [
+      "O002",
+      "quantity cast to integer"
+    ],
+    [
+      "O003",
+      "broken store removed"
+    ],
+    [
+      "O004",
+      "invalid date removed"
+    ],
+    [
+      "O005",
+      "invalid quantity removed"
+    ],
+    [
+      "O006",
+      "missing status removed"
+    ],
+    [
+      "O007",
+      "duplicate ID removed"
+    ]
+  ],
+  "recheck": []
+}
